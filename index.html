@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Cancer Awareness & Support</title>
+
+    <link rel="stylesheet" href="style.css" />
+</head>
+
+<body>
+
+    <header>
+        <h1>Cancer Awareness & Support</h1>
+    </header>
+
+    <section class="section">
+        <h2>Understanding • Hope • Strength</h2>
+        <p class="center-text">
+            Early detection saves lives. Spreading awareness is the first step toward support, healing, and hope.
+        </p>
+    </section>
+
+    <section class="section">
+        <h2>Inspirational Quote</h2>
+        <div id="quoteBox">Loading quote...</div>
+    </section>
+
+    <section class="section">
+        <h2>Contact Us</h2>
+        <form onsubmit="event.preventDefault(); alert('Message submitted (frontend only).');">
+            <input type="text" placeholder="Your Name" required />
+            <input type="email" placeholder="Your Email" required />
+            <textarea rows="5" placeholder="Your Message" required></textarea>
+            <button type="submit">Send Message</button>
+        </form>
+    </section>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
